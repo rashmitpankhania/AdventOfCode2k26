@@ -35,6 +35,7 @@ public class AdventOfCodeDay4 {
 
 
             for (int length = 1; length <= chars.length; length++) {
+                // probably do a binary search or something but brute force just works in advent of code so :((
                 char[] allocatedChar = new char[chars.length];
                 boolean found = true;
                 if (length >= 0) System.arraycopy(chars, 0, allocatedChar, 0, length);
